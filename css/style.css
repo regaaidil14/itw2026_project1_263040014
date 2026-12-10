@@ -51,28 +51,66 @@ body {
 }
 
 /* BERANDA */
-.welcome {
-    width: auto;
-    height: 600px;
-    background: linear-gradient(to right, #27005D, #9400FF);
-    border: 1px solid white;
-    margin: 10px;
-    border-radius: ;
-}
-
 .container-beranda {
-    
-}
-
-.selamat-datang {
+    width: 100%;
+    min-height: 100vh;
+    padding: 0 2vw;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    font-size: clamp(3rem, 12vw, 5rem);
+    text-align: center;
+    overflow: hidden;
+    background: linear-gradient(to right, #27005D, #9400FF);
+    margin: 10px;
+}
+
+
+.selamat-datang {
+    display: grid;
+    grid-template-columns: 1fr;
     font-weight: 900;
     text-align: center;
     line-height: 1;
     margin: 0;
     color: aliceblue;
+}
+
+.nama-judul {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    max-width: none;
+    text-align: center;
+    color: rgb(78, 194, 243);
+    font-size: 100px;
+}
+
+.container-tag {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: 16px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.container-tag a {
+    list-style: none;
+    text-decoration: none;
+}
+
+.beranda-kontak {
+    padding: 8px;
+    background-color: aliceblue;
+    border: #27005D;
+    border-radius: 50px;
+}
+
+.beranda-project {
+    background-color: aliceblue;
+    padding: 8px;
+    border: #27005D;
+    border-radius: 50px;
 }
 
