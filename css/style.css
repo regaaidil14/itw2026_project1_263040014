@@ -13,30 +13,31 @@ body {
 
 /* NAVBAR */
 .demo-navbar {
-    border: 2px solid white;
-    padding: 20px;
-    margin: 20px;
+    border: 1px solid white;
+    padding: 10px;
+    margin: 10px;
     background: linear-gradient(to right, #27005D, #9400FF);
-    border-radius: 30px;
+    border-radius: 10px;
 }
 
 .navbar {
-    display: flex;
-    background-color: #27005D;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 20px;
     color: white;
     padding: 10px;
     border-radius: 25px;
-    justify-content: space-between;
-
 }
 
 .navbar-menu {
-    display: flex;
-    justify-content: center;
-    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, max-content));
+    justify-content: end;
     align-items: center;
-    gap: 20px;
+    gap: 10px;
     list-style: none;
+    font-weight: bold;
 }
 
 .navbar-menu a {
