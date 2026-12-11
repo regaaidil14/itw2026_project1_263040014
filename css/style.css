@@ -30,13 +30,12 @@ body {
     border-radius: 25px;
 }
 
-/* Menu navigasi */
 .navbar-menu {
   display: flex;
   gap: 30px;
 }
 
-/* Hamburger */
+/* Garis */
 .navigasi {
   display: none;
   flex-direction: column;
@@ -72,7 +71,7 @@ body {
     background-color: white;
   }
 
-  #menu-navbar:checked ~ .nav-menu {
+  #menu-navbar:checked ~ .navbar-menu {
     display: flex;
   }
 }
@@ -94,7 +93,7 @@ body {
 }
 
 /* BERANDA */
-.container-beranda {
+main .container-beranda {
     width: 100%;
     min-height: 100vh;
     display: flex;
@@ -108,7 +107,7 @@ body {
 }
 
 
-.selamat-datang {
+main .container-beranda .selamat-datang {
     display: grid;
     grid-template-columns: 1fr;
     font-weight: 900;
@@ -118,50 +117,66 @@ body {
     color: aliceblue;
 }
 
-.nama-judul {
+main .container-beranda .nama-judul {
     display: grid;
     grid-template-columns: 1fr;
     width: 100%;
     max-width: none;
+    padding-top: 10px;
     text-align: center;
     color: rgb(78, 194, 243);
     font-size: 100px;
-}
+}   
 
-.container-tag {
+main .container-beranda .container-tag {
     display: grid;
     grid-auto-flow: column;
     grid-auto-columns: max-content;
-    gap: 16px;
+    gap: 10px;
     margin-top: 20px;
     justify-content: center;
 }
 
-.container-tag a {
+main .container-beranda .container-tag a {
     list-style: none;
     text-decoration: none;
 }
 
-.beranda-kontak {
+main .container-beranda .container-tag .beranda-kontak {
     padding: 8px;
-    background-color: aliceblue;
-    border: #27005D;
-    border-radius: 50px;
+    background-color: rgb(70, 49, 145);
+    border: 1px solid aliceblue;
+    border-radius: 10px;
+    color: white;
 }
 
-.beranda-project {
-    background-color: aliceblue;
+main .container-beranda .container-tag .beranda-project {
     padding: 8px;
-    border: #27005D;
-    border-radius: 50px;
+    background-color: rgb(70, 49, 145);
+    border: 1px solid aliceblue;
+    border-radius: 10px;
+    color: white;
 }
 
 /* ABOUT */
-.foto-profil {
-    width: 200px;
-    height: 200px;
+main .tentang {
+    min-width: 100vw;
+    background-color: white;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
 }
 
-.tentang {
-
+main .tentang .foto-profil {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
 }
+
+main .beranda .judul-tentang {
+    font-weight: 100px;
+}
+
