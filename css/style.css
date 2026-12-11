@@ -21,8 +21,8 @@ body {
 }
 
 .navbar {
-    display: grid;
-    grid-template-columns: auto 1fr;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
     gap: 20px;
     color: white;
@@ -30,24 +30,67 @@ body {
     border-radius: 25px;
 }
 
+/* Menu navigasi */
 .navbar-menu {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(80px, max-content));
-    justify-content: end;
-    align-items: center;
-    gap: 10px;
-    list-style: none;
-    font-weight: bold;
+  display: flex;
+  gap: 30px;
 }
 
-.navbar-menu a {
-    color: aqua;
-    text-decoration: none;
+/* Hamburger */
+.navigasi {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.navigasi span {
+  width: 30px;
+  height: 3px;
+  background-color: rgb(249, 249, 249);
+}
+
+/* Checkbox disembunyikan */
+#menu-navbar {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navigasi {
+    display: flex;
+  }
+
+  .navbar-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    padding: 20px;
+    background-color: white;
+  }
+
+  #menu-navbar:checked ~ .nav-menu {
+    display: flex;
+  }
+}
+
+.navbar-menu li {
+    list-style: none;
+        font-weight: bold;
 }
 
 .judul-navbar {
     display: grid;
     gap: 10px;
+    font-size: 20px;
+}
+
+.navbar-menu a {
+    color: aqua;
+    text-decoration: none;
 }
 
 /* BERANDA */
@@ -120,5 +163,5 @@ body {
 }
 
 .tentang {
-    
+
 }
