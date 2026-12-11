@@ -14,8 +14,8 @@ body {
 /* NAVBAR */
 .demo-navbar {
     border: 1px solid white;
-    padding: 10px;
-    margin: 10px;
+    padding: 5px;
+    margin: 5px;
     background: linear-gradient(to right, #27005D, #9400FF);
     border-radius: 10px;
 }
@@ -54,7 +54,6 @@ body {
 .container-beranda {
     width: 100%;
     min-height: 100vh;
-    padding: 0 2vw;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -114,3 +113,12 @@ body {
     border-radius: 50px;
 }
 
+/* ABOUT */
+.foto-profil {
+    width: 200px;
+    height: 200px;
+}
+
+.tentang {
+    
+}
