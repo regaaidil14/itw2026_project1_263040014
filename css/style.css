@@ -12,17 +12,16 @@ body {
 }
 
 /* NAVBAR */
-.demo-navbar {
-    border: 1px solid white;
-    padding: 5px;
-    margin: 5px;
+header .demo-navbar {
+    height: 75px;
+    border-bottom: 2px solid white;
     background: linear-gradient(to right, #27005D, #9400FF);
-    border-radius: 10px;
 }
 
-.navbar {
+header .demo-navbar .navbar {
     display: flex;
     justify-content: space-between;
+    height: 100%;
     align-items: center;
     gap: 20px;
     color: white;
@@ -30,9 +29,11 @@ body {
     border-radius: 25px;
 }
 
-.navbar-menu {
-  display: flex;
-  gap: 30px;
+header .demo-navbar .navbar .judul-navbar {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    font-size: 20px;
 }
 
 /* Garis */
@@ -46,21 +47,25 @@ body {
 .navigasi span {
   width: 30px;
   height: 3px;
-  background-color: rgb(249, 249, 249);
+  background-color: white;
 }
 
-/* Checkbox disembunyikan */
 #menu-navbar {
   display: none;
 }
 
-/* Responsive */
+header .demo-navbar .navbar .navbar-menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
 @media (max-width: 768px) {
   .navigasi {
     display: flex;
   }
 
-  .navbar-menu {
+  header .demo-navbar .navbar .navbar-menu {
     display: none;
     flex-direction: column;
     position: absolute;
@@ -76,18 +81,8 @@ body {
   }
 }
 
-.navbar-menu li {
-    list-style: none;
-        font-weight: bold;
-}
-
-.judul-navbar {
-    display: grid;
-    gap: 10px;
-    font-size: 20px;
-}
-
-.navbar-menu a {
+header .demo-navbar .navbar .navbar-menu li a {
+    font-weight: bold;
     color: aqua;
     text-decoration: none;
 }
