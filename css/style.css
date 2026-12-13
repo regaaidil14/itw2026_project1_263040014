@@ -35,7 +35,7 @@ header {
     color: white;
 }
 
-.judul-navbar {
+.title-navbar {
     font-size: 20px;
 }
 
@@ -63,13 +63,13 @@ header {
     display: none;
 }
 
-.navigasi {
+.navigation {
     flex-direction: column;
     gap: 6px;
     cursor: pointer;
 }
 
-.navigasi span {
+.navigation span {
     width: 30px;
     height: 3px;
     background-color: white;
