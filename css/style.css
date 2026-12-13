@@ -59,7 +59,7 @@ header {
 
 /* TOMBOL GARIS TIGA */
 #menu-navbar,
-.navigasi {
+.navigation {
     display: none;
 }
 
@@ -83,7 +83,7 @@ main {
 
 /* RESPONSIVE */
 @media (max-width: 768px) {
-    .navigasi {
+    .navigation {
         display: flex;
     }
 
