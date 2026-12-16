@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: #333;
+}
+
+/* HEADER & NAVBAR */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    padding: 20px 0;
+    border-bottom: 2px solid white;
+    background: linear-gradient(to right, #27005D, #9400FF);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    color: white;
+}
+
+.title-navbar {
+    font-size: 20px;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navbar-menu a {
+    font-weight: bold;
+    color: aqua;
+    text-decoration: none;
+}
+
+.navbar-menu a:hover {
+    color: yellow;
+}
+
+/* TOMBOL GARIS TIGA */
+#menu-navbar,
+.navigation {
+    display: none;
+}
+
+.navigation {
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.navigation span {
+    width: 30px;
+    height: 3px;
+    background-color: white;
+}
+
+/* BERANDA */
+main {
+    margin: 0;
+    padding: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .navigation {
+        display: flex;
+    }
+
+    .navbar-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background-color: #27005D;
+    }
+
+    #menu-navbar:checked ~ .navbar-menu {
+        display: flex;
+    }
+}
+/* ABOUT */
+/* main .tentang {
+    min-width: 100vw;
+    background-color: white;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+main .tentang .foto-profil {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+main .beranda .judul-tentang {
+    font-weight: 100px;
+} */
