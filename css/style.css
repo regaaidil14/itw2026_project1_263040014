@@ -74,8 +74,12 @@ header {
     background-color: white;
 }
 
-/* RESPONSIVE */
-@media (max-width: 768px) {
+/* HP */
+@media (max-width: 1024px) {
+    html {
+        font-size: 75%;
+    }
+
     .navigation {
         display: flex;
     }
@@ -95,11 +99,17 @@ header {
         display: flex;
     }
 }
+
+@media (max-width: 768px) {
+    html {
+        font-size: 55%;
+    }
+}
 /* HERO */
 .hero {
     max-width: 1140px;
     min-height: calc(100vh - 96px);
-    margin-left: 30px;
+    margin: 0 auto;
     padding: 40px 20px 64px;
     display: flex;
     align-items: center;
@@ -117,7 +127,8 @@ header {
     font-size: clamp(2.35rem, 4.4vw, 3.6rem);
     font-weight: 800;
     color: aliceblue;
-    margin-bottom: 22px;
+    margin-bottom: 60px;
+    text-align: center;
 }
 
 .hello {
@@ -133,19 +144,21 @@ header {
 }
 
 .major {
-    background-color: aliceblue;
-    font-size: 15px;
+    background-color:#27005D;
+    color: aliceblue;
+    font-size: 12px;
     display: block;
     width: fit-content;
-    padding: 5px;
+    padding: 8px;
     border-radius: 20px;
+    border: 1px solid #fbfafc;
     margin-top: 5px;
+    margin-bottom: 20px;
 }
 
 .description {
     font-size: 1.01em;
     color: aliceblue;
-    margin-top: 10px;
     margin-bottom: 20px;
 }
 
@@ -160,7 +173,7 @@ header {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 13px 28px;
+    padding: 10px 25px;
     border-radius: 30px;
     text-decoration: none;
 }
@@ -206,12 +219,12 @@ header {
     padding: 0px 28px 20px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-between;
+    
 }
 
 .about-header {
     text-align: center;
-    margin-bottom: 56px;
 }
 
 .desc-title {
@@ -219,21 +232,36 @@ header {
     font-weight: 800;
     letter-spacing: 1px;
     color: aliceblue;
-    margin-bottom: 12px;
+    /* margin-bottom: 12px; */
 }
 
 .title-stories {
     font-size: 1rem;
     color: aqua;
     line-height: 1.6;
+    margin-bottom: 20px;
 }
 
-.title-about {
-    font-size: 1.35rem;
-    font-weight: 700;
-    letter-spacing: 1px;
+.hobbies {
     color: #9400FF;
-    margin-bottom: 10px;
+}
+
+.about-main {
+    display: flex;
+    flex-direction: column;
+    /* background: linear-gradient(to right, #27005D, #9400FF);
+    padding: 20px 20px;
+    border-radius: 20px;
+    border: 1px solid aliceblue; */
+}
+
+
+.title-about {
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #9400FF;
+    margin-bottom: 1px;
 }
 
 .about-major {
@@ -246,5 +274,26 @@ header {
     font-size: 0.8rem;
     font-weight: 700;
     color: azure;
+    margin-bottom: 20px;
 }
 
+.description-about {
+    font-size: 1.01em;
+    color: aliceblue;
+    margin-bottom: 10px;
+}
+
+.about-interest {
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    border-radius: 17px;
+}
+
+.interest-head {
+    text-align: center;
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-top: 10px;
+}
