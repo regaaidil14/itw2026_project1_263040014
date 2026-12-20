@@ -10,7 +10,6 @@ html {
 
 /* BODY */
 body {
-    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     background-color: black;
     color: #333;
@@ -75,12 +74,6 @@ header {
     background-color: white;
 }
 
-/* BERANDA */
-main {
-    margin: 0;
-    padding: 0;
-}
-
 /* RESPONSIVE */
 @media (max-width: 768px) {
     .navigation {
@@ -103,23 +96,36 @@ main {
     }
 }
 /* ABOUT */
-/* main .tentang {
-    min-width: 100vw;
-    background-color: white;
-    display: flex;
-    align-items: flex-start;
-    gap: 20px;
-    max-width: 1000px;
+.hero {
+    max-width: 1140px;
+    min-height: calc(100vh - 96px);
     margin: 0 auto;
-    padding: 20px;
+    padding: 40px 28px 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
 }
 
-main .tentang .foto-profil {
-    width: 300px;
-    max-width: 100%;
-    height: auto;
+.container-page {
+    flex: 1.25;
+    max-width: 610px;
+    animation: fadeUp 0.7s ease both;
 }
 
-main .beranda .judul-tentang {
-    font-weight: 100px;
-} */
+.welcome-domain {
+    font-size: clamp(2.35rem, 4.4vw, 3.6rem);
+    font-weight: 800;
+    color: aliceblue;
+    margin-bottom: 22px;
+    margin-top: 20px;
+    text-align: center
+}
+
+.hello {
+    font-size: 1.35rem;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
