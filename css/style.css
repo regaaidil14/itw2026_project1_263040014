@@ -149,11 +149,12 @@ header {
     font-size: 12px;
     display: block;
     width: fit-content;
-    padding: 8px;
+    padding: 7px 15px;
     border-radius: 20px;
     border: 1px solid #fbfafc;
     margin-top: 5px;
     margin-bottom: 20px;
+    letter-spacing: 2px;
 }
 
 .description {
@@ -214,7 +215,7 @@ header {
 .about {
     max-width: 1140px;
     width: 100%;
-    /* min-height: 100vh; */
+    min-height: 100vh;
     margin: 0 auto;
     padding: 0px 28px 20px;
     display: flex;
@@ -288,6 +289,7 @@ header {
     display: flex;
     flex-direction: column;
     border-radius: 17px;
+    margin-bottom: 30px;
 }
 
 .interest-head {
@@ -296,4 +298,72 @@ header {
     font-weight: 700;
     letter-spacing: -1px;
     margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.interest-category {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.interest-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+
+.interest-card {
+    background-color: #27005D;
+    color: #fbfafc;
+    width: 300px;
+    padding: 30px;
+    border-radius: 8px;
+    overflow-wrap: break-word;
+}
+
+.interest-title {
+    font-size: 25px;
+    margin-bottom: 20px;
+    text-align: center;
+
+}
+
+.interest-desc {
+    text-align:center;
+}
+
+.skill {
+    max-width: 1140px;
+    width: 100%;
+    /* min-height: 100vh; */
+    margin: 0 auto;
+    padding: 0px 28px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #fbfafc;
+}
+
+.skill-title {
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 100px;
+}
+
+.skill-rega {
+    background-color: #27005D;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.skill-item {
+    background-color: black;
+    color: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
 }
