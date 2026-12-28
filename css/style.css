@@ -220,6 +220,7 @@ section {
 }
 
 .head-about {
+  padding: 80px;
   color: var(--text-color-main);
   text-align: center;
   text-transform: uppercase;
@@ -304,6 +305,7 @@ section {
   padding: 4vw;
 }
 .head-skill {
+  padding: 80px;
   color: var(--text-color-main);
   text-align: center;
   text-transform: uppercase;
@@ -316,6 +318,7 @@ section {
   padding: 20px;
   background-color: var(--dark-blue-1);
   border-radius: 10px;
+  margin-bottom: 80px;
 }
 
 .desc-skill {
@@ -362,7 +365,9 @@ section {
 .project {
   padding: 4vw;
 }
+
 .head-project {
+  padding-top: 80px;
   color: var(--text-color-main);
   text-align: center;
   text-transform: uppercase;
@@ -371,7 +376,66 @@ section {
   font-family: var(--font-head);
 }
 
+.desc-project {
+  font-family: var(--font-body);
+  color: var(--text-color-secc);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
 .container-project {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.project-item {
+  width: 100%;
+  margin: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: var(--dark-blue-1);
+  border: 12px;
+}
+
+.fig-project {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  border-radius: 1rem;
+}
+
+.projecti-info {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1;
+}
+
+.type-project {
+  font-family: var(--font-head);
+  color: var(--text-color-secc);
+  padding-top: 1rem;
+  font-size: clamp(1.1rem, 1.5vw, 1, 2rem);
+  margin-bottom: 0.8rem;
+}
+
+.info-project {
+  font-family: var(--text-color-secc);
+  color: var(--text-color-secc);
+  overflow-wrap: break-word;
+}
+
+/* .container-project {
   padding: 20px;
   display: flex;
   flex-wrap: wrap;
@@ -380,11 +444,10 @@ section {
 
 .project-item {
   background-color: var(--dark-blue-1);
-  padding: 10px;
-  width: 100%;
-  height:;
+  width: 200px;
   border-radius: 10px;
   flex: 1 1 180px;
+  padding: 10px;
   overflow: hidden;
   border: 1px solid darkblue;
   text-align: center;
@@ -395,8 +458,19 @@ section {
   height: 200px;
   object-fit: cover;
   object-position: top;
-  /* border-radius: 10px; */
+  border-radius: 10px;
 }
+
+.project-info h4 {
+  padding: 0.5rem;
+  font-family: var(--font-head);
+  color: var(--text-color-main);
+}
+
+.project-info p {
+  font-family: var(--font-body);
+  color: var(--text-color-secc);
+} */
 
 /* SECTION PROJECT END */
 
@@ -467,4 +541,15 @@ section {
     grid-area: category;
   }
   /* queris section about end */
+
+  /* queris section project start */
+
+  .container-project {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.1rem;
+    padding: 1rem;
+  }
+
+  /* queris section project end */
 }
