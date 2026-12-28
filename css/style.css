@@ -37,7 +37,7 @@ section {
   border-bottom: 1px solid darkblue;
 }
 
-/* NAVITAGION */
+/* NAVITAGION START */
 .header {
   position: sticky;
   top: 0;
@@ -137,3 +137,106 @@ section {
   transform: translateY(-8.5px) rotate(-45deg);
 }
 /* Hamburger menu end */
+
+/* NAVIGATION END */
+
+/* SECTION HERO START */
+.hero {
+  min-height: calc(100vh - 45px); /*video wpu 16.5*/
+  display: flex;
+  align-items: center;
+  background-image: url("../img/bg-rega.jpeg");
+  background-position: center 90%; /*tanya ai*/
+  background-repeat: no-repeat;
+  background-size: 130%; /*tanya Ai*/
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 40%;
+  /* background: linear-gradient(
+    0deg,
+    rgba(15, 41, 74, 1) 3%,
+    rgba(8, 164, 255, 0) 25%
+  ); video website pak dhika menit 1.00.00 */
+}
+
+.content {
+  padding: 1.4rem 7%;
+  max-width: 60rem;
+  position: absolute;
+  bottom: 0;
+  text-align: center;
+}
+
+.watermark {
+  font-size: 3vh;
+  color: black;
+  font-family: var(--font-body);
+  font-weight: 500;
+}
+
+.tagline {
+  font-size: 2.5em;
+  font-family: var(--font-head);
+  color: var(--text-color-main);
+  text-shadow: 1px 1px 3px rgba(15, 41, 74, 0.6);
+  line-height: 1;
+}
+
+.username {
+  margin-top: 0.3rem;
+  font-size: 3vw;
+  color: var(--text-color-secc);
+  font-family: var(--font-body);
+  font-weight: 500;
+}
+
+.cta {
+  margin-top: 1rem;
+  display: inline-block;
+  padding: 0.3rem 1rem;
+  font-size: 1rem;
+  color: var(--text-color-secc);
+  background-color: var(--dark-blue-1);
+  gap: 1rem;
+  text-decoration: none;
+  font-family: var(--font-head);
+  border-radius: 0.5rem;
+  box-shadow: 1px 1px 3px rgba(8, 164, 255, 1);
+}
+/* SECTION HERO END */
+
+/* MEDIA QUERIS */
+/* tablet */
+@media (min-width: 48em) {
+  /* queris navbar start */
+  .hamburger {
+    display: none;
+  }
+
+  .navigation {
+    position: static;
+    display: block;
+    width: auto;
+    background-color: transparent;
+    border-bottom: none;
+  }
+
+  .list-navigation {
+    flex-direction: row;
+    padding: 0;
+    gap: 1.25rem;
+  }
+  /* queris navbar end */
+
+  /* queris section start */
+  .hero {
+    background-position: center 65%;
+  }
+  /* queris section end */
+}
