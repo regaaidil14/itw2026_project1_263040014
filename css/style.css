@@ -474,6 +474,89 @@ section {
 
 /* SECTION PROJECT END */
 
+/* SECTION EXPERIENCE START */
+.experience {
+  padding: 4vw;
+}
+
+.head-experience {
+  padding-top: 80px;
+  color: var(--text-color-main);
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 4px rgba(8, 63, 136, 1);
+  margin-bottom: 2rem;
+  font-family: var(--font-head);
+}
+
+.desc-experience {
+  font-family: var(--font-body);
+  color: var(--text-color-secc);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.timeline {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 12% 2rem;
+}
+
+.content-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 2rem;
+  margin: 0 2rem;
+  background-color: var(--dark-blue-1);
+  border: 3px solid darkblue;
+  border-radius: 1rem;
+  font-size: 1rem;
+  transition: 0.4s ease;
+}
+
+.content-box:hover {
+  box-shadow: 0 0 25px var(--light-blue-1);
+  border: 3px solid var(--light-blue-1);
+}
+
+/* bulet garis timeline */
+.content-box::before {
+  position: absolute;
+  content: "";
+  width: 25px;
+  height: 25px;
+  background-color: var(--light-blue-1);
+  border-radius: 50%;
+  left: -50px;
+  top: 65px;
+}
+
+.timeline-box {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  border-left: 5px solid var(--light-blue-1);
+}
+
+.date {
+  font-family: var(--font-body);
+  color: var(--text-color-secc);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.company {
+  font-family: var(--font-head);
+  color: var(--text-color-main);
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+/* SECTION EXPERIENCE END */
+
 /* MEDIA QUERIS */
 /* tablet */
 @media (min-width: 48em) {
@@ -550,6 +633,5 @@ section {
     gap: 1.1rem;
     padding: 1rem;
   }
-
   /* queris section project end */
 }
