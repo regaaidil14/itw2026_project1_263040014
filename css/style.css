@@ -1,3 +1,21 @@
+:root {
+  --font-head: "Outfit";
+  --font-body: "Inter";
+  --text-color-main: #f8fafc;
+  --text-color-secc: #cbd5e1;
+  --dark-blue-1: #0f294a;
+  --dark-blue-2: #071426;
+  --dark-blue-3: #020408;
+  --light-blue-1: #08a4ff;
+  --light-blue-2: #26b1ff;
+  --gradient-midnight: linear-gradient(
+    180deg,
+    var(--dark-blue-1) 0%,
+    var(--dark-blue-2) 45%,
+    var(--dark-blue-3) 100%
+  );
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -8,371 +26,114 @@ html {
   scroll-behavior: smooth;
 }
 
-/* BODY */
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: aliceblue;
-  background: linear-gradient(
-    135deg,
-    #caf0f8 0%,
-    #48cae4 20%,
-    #00b4d8 50%,
-    #03045e 100%
-  );
+  font-family: var(--font-body);
+  background: var(--gradient-midnight);
+  background-attachment: fixed;
 }
 
-/* HEADER & NAVBAR */
-header {
+section {
+  padding: 60px 0;
+  border-bottom: 1px solid darkblue;
+}
+
+/* NAVITAGION */
+.header {
   position: sticky;
   top: 0;
   z-index: 9999;
-  padding: 20px 0;
-  border-bottom: 2px solid white;
-  background: linear-gradient(to right, #005380, #1687e3);
-}
-
-.navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
-  padding: 10px 20px;
-  color: white;
+  background-color: var(--dark-blue-2);
+  border-bottom: 1px solid darkblue;
+  /* ubah jika sudah selesai ikuti video pak dika */
+  padding: 1em 2em;
+  /* ubah jika sudah selesai ikuti video pak dika */
 }
 
-.title-navbar {
-  font-size: 20px;
+.logo {
+  color: var(--text-color-main);
+  font-size: 3.5vh;
 }
 
-.navbar-menu {
-  display: flex;
-  gap: 30px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.navbar-menu a {
-  font-weight: bold;
-  color: aqua;
-  text-decoration: none;
-}
-
-.navbar-menu a:hover {
-  color: yellow;
-}
-
-/* TOMBOL GARIS TIGA */
-#menu-navbar,
 .navigation {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: var(--dark-blue-2);
+  border-bottom: 1px solid darkblue;
   display: none;
 }
 
-.navigation {
+.list-navigation {
+  list-style: none;
+  display: flex;
   flex-direction: column;
-  gap: 6px;
-  cursor: pointer;
-}
-
-.navigation span {
-  width: 30px;
-  height: 3px;
-  background-color: white;
-}
-
-/* HP */
-@media (max-width: 1024px) {
-  html {
-    font-size: 75%;
-  }
-
-  .navigation {
-    display: flex;
-  }
-
-  .navbar-menu {
-    display: none;
-    flex-direction: column;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    padding: 20px;
-    background-color: #27005d;
-  }
-
-  #menu-navbar:checked ~ .navbar-menu {
-    display: flex;
-  }
-}
-
-@media (max-width: 768px) {
-  html {
-    font-size: 55%;
-  }
-}
-/* HERO */
-.hero {
-  max-width: 1140px;
-  min-height: calc(100vh - 96px);
-  margin: 0 auto;
-  padding: 40px 20px 64px;
-  display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 55px;
+  padding: 1rem 0;
+  gap: 1rem;
 }
 
-.container-page {
-  flex: 1.25;
-  max-width: 610px;
-}
-
-.welcome-domain {
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 800;
-  color: aliceblue;
-  margin-bottom: 50px;
-}
-
-.hello {
-  font-size: 1.35rem;
-  font-weight: bold;
-  color: white;
-}
-
-.hello-edit {
-  color: #0a7ced;
-}
-
-.title-name {
-  font-size: clamp(2.35rem, 4.4vw, 3.6rem);
-  font-weight: bold;
-}
-
-.major {
-  background-color: rgb(43, 178, 223);
-  font-size: 12px;
-  width: fit-content;
-  padding: 7px 15px;
-  border-radius: 20px;
-  border: 1px solid #fbfafc;
-  margin-top: 5px;
-  margin-bottom: 20px;
-  letter-spacing: 2px;
-}
-
-.description {
-  font-size: 1.01em;
-  color: aliceblue;
-  margin-bottom: 20px;
-}
-
-/* BUTON PAGE HERO */
-.container-tag {
+/* pindah ke desktop nanti */
+/* .list-navigation {
+  list-style: none;
   display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-}
+  gap: 0.5rem;
+} */
+/* pindah ke desktop nanti */
 
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 6px 20px;
-  border-radius: 30px;
+.list-navigation a {
   text-decoration: none;
+  color: var(--text-color-secc);
+  font-weight: 500;
+  font-size: 2vh;
 }
 
-.page-btn {
-  background-color: rgb(43, 178, 223);
-  color: aliceblue;
-  border: 1px solid white;
+.list-navigation a:hover {
+  color: var(--light-blue-2);
 }
 
-.page-btn:hover {
-  background-color: rgb(34, 167, 211);
-  box-shadow: 2px 2px 5px rgb(1, 81, 150);
+/* Hamburger menu start */
+.menu-toggle {
+  display: none;
 }
 
-.image-wrapper {
-  flex: 0.9;
+.hamburger {
   display: flex;
-  justify-content: center;
-  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 1.75rem; /*28px*/
+  height: 1.25rem; /*20px*/
+  cursor: pointer;
+  z-index: 9999;
 }
 
-.image-ring {
-  width: min(400px, 80vw);
-  aspect-ratio: 1;
-  padding: 10px;
-  border-radius: 50%;
-  background: #27005d;
-  border: 5px solid #9400ff;
-}
-
-.picture {
+.hamburger span {
   width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center;
+  height: 3px;
+  background-color: var(--text-color-main);
+  border-radius: 2px;
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+  transform-origin: center;
+}
+
+.menu-toggle:checked ~ .navigation {
   display: block;
 }
 
-/* ABOUT */
-.about {
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 80px 28px 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
+.menu-toggle:checked ~ .hamburger span:nth-child(1) {
+  transform: translateY(8.5px) rotate(45deg);
 }
 
-.about-header {
-  text-align: center;
+.menu-toggle:checked ~ .hamburger span:nth-child(2) {
+  opacity: 0;
 }
 
-.desc-title {
-  font-size: clamp(2rem, 3.6vw, 2.75rem);
-  font-weight: 800;
-  letter-spacing: 1px;
-  color: aliceblue;
-  /* margin-bottom: 12px; */
+.menu-toggle:checked ~ .hamburger span:nth-child(3) {
+  transform: translateY(-8.5px) rotate(-45deg);
 }
-
-.title-stories {
-  font-size: 1rem;
-  color: aqua;
-  line-height: 1.6;
-  margin-bottom: 20px;
-}
-
-.hobbies {
-  color: #9400ff;
-}
-
-.about-main {
-  display: flex;
-  flex-direction: column;
-  /* background: linear-gradient(to right, #27005D, #9400FF);
-    padding: 20px 20px;
-    border-radius: 20px;
-    border: 1px solid aliceblue; */
-}
-
-.title-about {
-  font-size: 40px;
-  font-weight: 800;
-  letter-spacing: -1px;
-  color: aliceblue;
-  margin-bottom: 1px;
-}
-
-.about-major {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 50px;
-}
-
-.desc-major {
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: azure;
-  margin-bottom: 20px;
-}
-
-.description-about {
-  font-size: 1.01em;
-  color: aliceblue;
-  margin-bottom: 10px;
-}
-
-.about-interest {
-  background-color: rgb(173, 213, 248);
-  color: #03045e;
-  border-radius: 17px;
-  margin-bottom: 30px;
-}
-
-.interest-head {
-  text-align: center;
-  font-size: 35px;
-  font-weight: 700;
-  letter-spacing: -1px;
-  margin-top: 10px;
-  margin-bottom: 20px;
-}
-
-.interest-category {
-  text-align: center;
-  font-size: 30px;
-  font-weight: 700;
-}
-
-.interest-container {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-  /* justify-content: center; */
-  padding-bottom: 50px;
-}
-
-.interest-card {
-  background-color: #27005d;
-  color: #fbfafc;
-  width: 300px;
-  padding: 30px;
-  border-radius: 8px;
-  overflow-wrap: break-word;
-}
-
-.interest-title {
-  font-size: 25px;
-  margin-bottom: 20px;
-  text-align: center;
-}
-
-.interest-desc {
-  text-align: center;
-}
-
-/* .skill {
-  max-width: 1140px;
-  width: 100%;
-  min-height: 100vh;
-  margin: 0 auto;
-  padding: 0px 28px 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  color: #fbfafc;
-}
-
-.skill-title {
-  text-align: center;
-  margin-bottom: 50px;
-  margin-top: 100px;
-}
-
-.skill-rega {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-  gap: 20px;
-  padding: 50px;
-  background-color: aliceblue;
-  justify-content: center;
-  border-radius: 20px;
-}
-
-.skill-item {
-  font-size: 20px;
-  font-weight: 1000;
-  background-color: rgb(44, 7, 225);
-  color: aliceblue;
-  padding: 20px;
-  border-radius: 10px;
-  align-content: center;
-  text-align: center;
-} */
+/* Hamburger menu end */
