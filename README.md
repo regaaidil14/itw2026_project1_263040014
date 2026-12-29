@@ -36,12 +36,12 @@ Website ini dibuat oleh seorang mahasiswa teknik informatika universitas pasunda
 
 | Tanggal    | Tool   | Untuk apa                                              | Yang saya ambil                                    |
 | ---------- | ------ | ------------------------------------------------------ | -------------------------------------------------- |
-| 2026-12-02 | Gemini | kenapa tidak bisa pakai space between                  | Tagline, saya edit sedikit                         |
-| 2026-12-02 | Gemini | memperbesar ukuran background foto                     | ambil lalu saya edit sesuai ukuran dan posisi      |
-| 2026-12-02 | Gemini | referensi breaks point                                 | ambil lalu saya edit sesuai ukuran                 |
-| 2026-12-02 | Gemini | referensi palet warna dan gradient                     | ambil lalu saya edit sesuaikan dengan kebutuhan    |
-| 2026-12-02 | Gemini | referensi font untuk body dan head                     | ambil lalu saya sortir dengan kombinasi yang cocok |
-| 2026-12-02 | Gemini | menjelaskan perbedaan calc dan clamp dalam bahasa bayi | memahami                                           |
+| 2026-12-13 | Gemini | cara agar text contact hanya angka                     | Tagline, saya edit sedikit                         |
+| 2026-12-13 | Gemini | referensi breaks point                                 | ambil lalu saya edit sesuai ukuran                 |
+| 2026-12-21 | Gemini | referensi palet warna dan gradient                     | ambil lalu saya edit sesuaikan dengan kebutuhan    |
+| 2026-12-21 | Gemini | referensi font untuk body dan head                     | ambil lalu saya sortir dengan kombinasi yang cocok |
+| 2026-12-27 | Gemini | memperbesar ukuran background foto                     | ambil lalu saya edit sesuai ukuran dan posisi      |
+| 2026-12-28 | Gemini | menjelaskan perbedaan calc dan clamp dalam bahasa bayi | saya pahami                                        |
 
 ## Bonus yang diklaim
 
@@ -49,3 +49,4 @@ Website ini dibuat oleh seorang mahasiswa teknik informatika universitas pasunda
 
 1. section experience = YT dan saya improve sesuai kebutuhan (https://youtu.be/65ZYBh5kLhQ?is=-tSr-1lS74gAQWX2)
 2. section hero background foto = YT Pak Sandhika Galih dan saya improve sesuai kebutuhan (https://youtu.be/MCVkMmYL-aY?is=NrLXra-3YzyeiMNt)
+3. navbar dan hamburger menu = WPU Course

@@ -222,7 +222,7 @@ section {
   font-family: var(--font-head);
 }
 
-.josjis {
+.container-fig {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -266,6 +266,7 @@ section {
   border-radius: 10px;
   padding: 20px;
   text-align: center;
+  margin: 0 1.5rem;
 }
 
 .title-interest {
@@ -322,7 +323,6 @@ section {
 
 .container-skill {
   padding: 20px;
-  background-color: var(--dark-blue-1);
   border-radius: 10px;
   margin-bottom: 80px;
 }
@@ -349,6 +349,7 @@ section {
   padding: 28px 16px;
   gap: 0.5rem;
   border-radius: 10px;
+  border: 2px solid var(--dark-blue-1);
   flex: 1 1 180px;
   display: flex;
   flex-direction: column;
@@ -393,6 +394,9 @@ section {
 .desc-project {
   font-family: var(--font-body);
   color: var(--text-color-secc);
+  font-size: clamp(1.2rem 2vw 1.5rem);
+  font-weight: 500;
+  padding: 0 1rem;
   text-align: center;
   margin-bottom: 1rem;
 }
@@ -402,13 +406,11 @@ section {
   flex-direction: column;
   gap: 16px;
   width: 100%;
-  margin: 0 auto;
-  padding: 20px;
+  padding: 60px;
 }
 
 .project-item {
   width: 100%;
-  margin: 0;
   border-radius: 10px;
   overflow: hidden;
   display: flex;
@@ -426,7 +428,7 @@ section {
 
 .fig-project {
   width: 100%;
-  height: 290px;
+  height: 230px;
   object-fit: cover;
   object-position: top;
   display: block;
@@ -454,6 +456,17 @@ section {
   font-family: var(--text-color-secc);
   color: var(--text-color-secc);
   overflow-wrap: break-word;
+  min-height: 7rem;
+}
+
+.link-project {
+  text-decoration: none;
+  font-family: var(--font-body);
+  color: var(--light-blue-1);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(0.8rem 1.5vh 1rem);
+  letter-spacing: 1.2px;
 }
 /* SECTION PROJECT END */
 
@@ -727,10 +740,11 @@ footer {
 
   .container-project {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: 1.1rem;
     padding: 1rem;
   }
+
   /* queris section project end */
 
   /* queris contact start */
@@ -745,9 +759,8 @@ footer {
     min-height: 400px;
   }
 
-  .social-links {
-    padding-left: 0;
-    padding-right: 0;
+  .social-button {
+    font-size: 0.8rem;
   }
 
   .action {
@@ -755,4 +768,20 @@ footer {
   }
 
   /* queris contact start */
+}
+
+/* desktop */
+@media (min-width: 64em) {
+  /* queris project */
+  .container-project {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    padding: 1rem;
+  }
+
+  /* queris contact */
+  .social-button {
+    font-size: 1.1rem;
+  }
 }
