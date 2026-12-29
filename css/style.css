@@ -143,6 +143,7 @@ section {
   background-size: 130%; /*tanya Ai*/
   position: relative;
   justify-content: center;
+  top: 0;
 }
 
 .hero::after {
