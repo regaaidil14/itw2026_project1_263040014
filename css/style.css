@@ -192,6 +192,7 @@ section {
   width: fit-content;
   padding: 0.3rem 1rem;
   font-size: clamp(1rem, 2vw, 1.5rem);
+  font-weight: 550;
   color: var(--text-color-secc);
   background-color: var(--dark-blue-1);
   text-decoration: none;
@@ -560,9 +561,9 @@ section {
   color: var(--light-blue-1);
   font-family: var(--font-head);
   font-size: clamp(1.2rem, 2vh, 1.5rem);
-  padding: 10px 20px;
-  margin: 10px;
-  border-radius: 25px;
+  padding: 7px 30px;
+  margin: 5px;
+  border-radius: 20px;
   text-decoration: none;
   font-weight: 700;
   border: 1px solid var(--light-blue-1);
@@ -570,7 +571,7 @@ section {
 
 .action {
   flex: 1;
-  padding: 1rem 5rem;
+  padding: 1rem 2.3rem;
   text-align: center;
 }
 
@@ -721,6 +722,10 @@ footer {
   .social-links {
     padding-left: 0;
     padding-right: 0;
+  }
+
+  .action {
+    padding: 1rem;
   }
 
   /* queris contact start */
