@@ -468,6 +468,10 @@ section {
   font-size: clamp(0.8rem 1.5vh 1rem);
   letter-spacing: 1.2px;
 }
+
+.link-project:hover {
+  color: var(--text-color-main);
+}
 /* SECTION PROJECT END */
 
 /* SECTION EXPERIENCE START */
@@ -614,15 +618,6 @@ section {
   text-align: center;
 }
 
-.input-group {
-  display: flex;
-  align-items: center;
-  margin: 1rem 0;
-  background-color: var(--dark-blue-1);
-  border: 1px solid var(--light-blue-1);
-  border-radius: 12px;
-}
-
 .form-contact {
   width: 100%;
   padding: 0.6rem;
@@ -630,6 +625,21 @@ section {
   background: none;
   font-family: var(--font-head);
   color: var(--text-color-main);
+  border-radius: 12px;
+}
+
+.merch {
+  font-family: var(--font-head);
+  color: var(--text-color-secc);
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  margin: 1rem 0;
+  background-color: var(--dark-blue-1);
+  border: 1px solid var(--light-blue-1);
   border-radius: 12px;
 }
 
@@ -644,10 +654,9 @@ section {
   border-radius: 12px;
 }
 
-.merch {
-  font-family: var(--font-head);
-  color: var(--text-color-secc);
-  margin-bottom: 1.5rem;
+.btn-contact:hover {
+  box-shadow: 0 0 10px var(--light-blue-1);
+  border: 1px solid var(--light-blue-1);
 }
 /* SECTION CONTACT END */
 
