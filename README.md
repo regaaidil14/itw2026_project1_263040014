@@ -42,6 +42,7 @@ Website ini dibuat oleh seorang mahasiswa teknik informatika universitas pasunda
 | 2026-12-21 | Gemini | referensi font untuk body dan head                     | ambil lalu saya sortir dengan kombinasi yang cocok |
 | 2026-12-27 | Gemini | memperbesar ukuran background foto                     | ambil lalu saya edit sesuai ukuran dan posisi      |
 | 2026-12-28 | Gemini | menjelaskan perbedaan calc dan clamp dalam bahasa bayi | saya pahami                                        |
+| 2026-12-30 | Gemini | menjelaskan pengertian viewport                        | saya pahami                                        |
 
 ## Bonus yang diklaim
 
