@@ -47,7 +47,9 @@ section {
   align-items: center;
   background-color: var(--dark-blue-2);
   border-bottom: 1px solid darkblue;
+  /* ubah jika sudah selesai ikuti video pak dika */
   padding: 1em 2em;
+  /* ubah jika sudah selesai ikuti video pak dika */
 }
 
 .logo {
@@ -141,7 +143,6 @@ section {
   background-size: 130%; /*tanya Ai*/
   position: relative;
   justify-content: center;
-  top: 0;
 }
 
 .hero::after {
