@@ -394,7 +394,7 @@ section {
 .desc-project {
   font-family: var(--font-body);
   color: var(--text-color-secc);
-  font-size: clamp(1.2rem 2vw 1.5rem);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
   font-weight: 500;
   padding: 0 1rem;
   text-align: center;
@@ -453,7 +453,7 @@ section {
 }
 
 .info-project {
-  font-family: var(--text-color-secc);
+  font-family: var(--font-body);
   color: var(--text-color-secc);
   overflow-wrap: break-word;
   min-height: 7rem;
@@ -465,7 +465,7 @@ section {
   color: var(--light-blue-1);
   font-weight: 700;
   text-transform: uppercase;
-  font-size: clamp(0.8rem 1.5vh 1rem);
+  font-size: clamp(0.8rem, 1.5vh, 1rem);
   letter-spacing: 1.2px;
 }
 
@@ -662,7 +662,7 @@ section {
 
 /* SECTION FOOTER START */
 footer {
-  background-color: var(--gradient-midnight);
+  background: var(--gradient-midnight);
   text-align: center;
   padding: 1rem 0;
   margin-top: 3rem;
@@ -719,11 +719,11 @@ footer {
     grid-template-areas:
       "photo description"
       "category category";
-    grid-template-columns: max-content minmax(1fr, 200px);
+    grid-template-columns: max-content minmax(200px, 1fr);
     gap: 1rem;
   }
 
-  .josjis {
+  .container-fig {
     grid-area: photo;
   }
 
