@@ -22,6 +22,7 @@ Website ini dibuat oleh seorang mahasiswa teknik informatika universitas pasunda
 5. #020408 (untuk pelengkap kombinasi kombinasin gradient body)
 6. #08a4ff ( untuk border dan hover blur)
 7. #26b1ff ( untuk border dan hover blur)
+   -palet warna ini saya gunakan karena saya menyukai warna biru dan sedang mengexplore kombinasi apa saja yang cocok untuk digabungkan-
 
 - Font :
 
