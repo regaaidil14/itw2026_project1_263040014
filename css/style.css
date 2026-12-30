@@ -794,4 +794,9 @@ footer {
   .social-button {
     font-size: 1.1rem;
   }
+
+  .box-interest {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
